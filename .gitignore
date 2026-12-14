@@ -30,3 +30,18 @@ generate_interactive_notebook.py
 generate_predictions_json.py
 generate_full_timeline_csv.py
 clean_emojis.py
+
+# Local secrets and developer-specific agent settings
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.claude/settings.local.json
+.codex/auth.json
+.codex/config.toml
+.cursor/mcp.json
+.cursor/settings.local.json
+.mcp.json
